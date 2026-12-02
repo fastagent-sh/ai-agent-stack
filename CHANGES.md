@@ -1,4 +1,4 @@
-# Changes — 2026-11-30
+# Changes — 2026-12-02
 
 [Back to the stack](README.md).
 
@@ -6,21 +6,21 @@
 
 | Project | Layer | Stars | Pace | Score |
 |---|---|---:|---:|---:|
-| [stablyai/orca](https://github.com/stablyai/orca) | Clients and interfaces | 147,068 | +1717/day | 65 |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Skills and instruction assets | 29,855 | +1570/day | 71 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 213,605 | +857/day | 34 |
+| [stablyai/orca](https://github.com/stablyai/orca) | Clients and interfaces | 149,562 | +1823/day | 61 |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Skills and instruction assets | 31,811 | +1496/day | 67 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 214,580 | +843/day | 34 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Skills and instruction assets | 77,188 | +748/day | 60 |
 | [obra/superpowers](https://github.com/obra/superpowers) | Skills and instruction assets | 321,801 | +740/day | 48 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Skills and instruction assets | 76,078 | +737/day | 60 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills and instruction assets | 336,274 | +733/day | 70 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Skills and instruction assets | 78,074 | +681/day | 54 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills and instruction assets | 337,204 | +717/day | 69 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Skills and instruction assets | 78,970 | +680/day | 54 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Skills and instruction assets | 191,189 | +644/day | 56 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Capability tools | 93,254 | +623/day | 64 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Skills and instruction assets | 313,504 | +584/day | 57 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Skills and instruction assets | 119,459 | +570/day | 61 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Capability tools | 94,161 | +634/day | 64 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Skills and instruction assets | 314,597 | +579/day | 56 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Skills and instruction assets | 120,352 | +564/day | 63 |
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Skills and instruction assets | 5,503 | +531/day | 37 |
-| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Model gateways, routing and account switching | 60,624 | +504/day | 60 |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | Memory and context | 22,949 | +473/day | 66 |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Harnesses and agent runtimes | 289,200 | +467/day | 70 |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Model gateways, routing and account switching | 61,117 | +493/day | 70 |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Harnesses and agent runtimes | 289,745 | +455/day | 70 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Skills and instruction assets | 156,989 | +440/day | 76 |
 
 ## New and already scoring
 
@@ -45,13 +45,13 @@ No release with real notes for over two months. Attention is not maintenance.
 
 | Project | Layer | Stars | Pace | Score |
 |---|---|---:|---:|---:|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 213,605 | +857/day | 34 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Memory and context | 94,957 | +52/day | 30 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 214,580 | +843/day | 34 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Memory and context | 95,024 | +52/day | 31 |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Capability tools | 90,486 | +48/day | 27 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Capability tools | 87,105 | +269/day | 31 |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Memory and context | 84,307 | +131/day | 35 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Memory and context | 69,728 | +40/day | 56 |
-| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | Frameworks and SDKs | 57,672 | +4/day | 28 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Memory and context | 69,889 | +50/day | 55 |
+| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | Frameworks and SDKs | 57,671 | +4/day | 28 |
 | [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | Personal and desktop assistants | 39,778 | +1/day | 15 |
-| [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | Research and knowledge agents | 38,364 | +69/day | 21 |
-| [continuedev/continue](https://github.com/continuedev/continue) | Coding agents | 36,592 | +8/day | 24 |
+| [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | Research and knowledge agents | 38,364 | +19/day | 17 |
+| [continuedev/continue](https://github.com/continuedev/continue) | Coding agents | 36,600 | +7/day | 24 |
