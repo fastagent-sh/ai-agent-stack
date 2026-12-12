@@ -1,4 +1,4 @@
-# Changes — 2026-12-11
+# Changes — 2026-12-12
 
 [Back to the stack](README.md).
 
@@ -6,21 +6,21 @@
 
 | Project | Layer | Stars | Pace | Score |
 |---|---|---:|---:|---:|
-| [stablyai/orca](https://github.com/stablyai/orca) | Clients and interfaces | 175,694 | +2619/day | 64 |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Model gateways, routing and account switching | 17,535 | +896/day | 70 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills and instruction assets | 345,030 | +827/day | 70 |
+| [stablyai/orca](https://github.com/stablyai/orca) | Clients and interfaces | 177,631 | +2698/day | 61 |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Model gateways, routing and account switching | 18,337 | +1065/day | 69 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills and instruction assets | 345,595 | +808/day | 70 |
 | [obra/superpowers](https://github.com/obra/superpowers) | Skills and instruction assets | 321,801 | +740/day | 48 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Skills and instruction assets | 321,337 | +704/day | 58 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Skills and instruction assets | 107,920 | +620/day | 71 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Skills and instruction assets | 209,338 | +613/day | 60 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Skills and instruction assets | 162,592 | +572/day | 76 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Skills and instruction assets | 321,791 | +682/day | 57 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Skills and instruction assets | 210,489 | +637/day | 61 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Skills and instruction assets | 108,736 | +634/day | 63 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Skills and instruction assets | 162,945 | +542/day | 76 |
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Skills and instruction assets | 5,503 | +531/day | 37 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Skills and instruction assets | 125,437 | +510/day | 56 |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Skills and instruction assets | 37,610 | +503/day | 66 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Skills and instruction assets | 83,543 | +452/day | 55 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Capability tools | 98,739 | +449/day | 55 |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | Memory and context | 27,009 | +446/day | 53 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 219,457 | +439/day | 34 |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Orchestration, durability and deployment | 23,853 | +494/day | 66 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Skills and instruction assets | 125,772 | +484/day | 56 |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | Memory and context | 26,953 | +452/day | 54 |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | Clients and interfaces | 8,179 | +422/day | 66 |
+| [blader/humanizer](https://github.com/blader/humanizer) | Skills and instruction assets | 51,270 | +417/day | 55 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Capability tools | 99,094 | +413/day | 61 |
 
 ## New and already scoring
 
@@ -45,13 +45,13 @@ No release with real notes for over two months. Attention is not maintenance.
 
 | Project | Layer | Stars | Pace | Score |
 |---|---|---:|---:|---:|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 219,457 | +439/day | 34 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Memory and context | 95,454 | +44/day | 28 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Capability tools | 219,747 | +373/day | 34 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Memory and context | 95,480 | +39/day | 27 |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Capability tools | 90,486 | +48/day | 27 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Capability tools | 87,105 | +269/day | 31 |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Memory and context | 84,307 | +131/day | 35 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Memory and context | 70,365 | +44/day | 57 |
-| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | Frameworks and SDKs | 57,678 | +1/day | 16 |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | Personal and desktop assistants | 43,135 | +15/day | 31 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Memory and context | 70,405 | +43/day | 56 |
+| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | Frameworks and SDKs | 57,680 | +2/day | 16 |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | Personal and desktop assistants | 43,146 | +15/day | 31 |
 | [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | Personal and desktop assistants | 39,778 | +1/day | 15 |
 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | Research and knowledge agents | 38,364 | +19/day | 17 |
